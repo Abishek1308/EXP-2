@@ -72,14 +72,17 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-<img width="922" height="796" alt="{794B62B2-F250-448B-8AF8-D040B8E2DEA9}" src="https://github.com/user-attachments/assets/b2db969a-f041-4421-a11d-488c666d3565" />
+<img width="1112" height="960" alt="image_ca18ffb" src="https://github.com/user-attachments/assets/4b7bdee5-cf49-423e-804f-ce585c95b5d7" />
+
 
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="1160" height="912" alt="image_6b353ee0" src="https://github.com/user-attachments/assets/6dfa6c40-92d4-462a-bfd6-a8ddd84d5c6b" />
+
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -89,27 +92,25 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |115 |0.16 |
+| 2 |120 |0.18 |
+| 3 |126 |0.20 |
+| 4 |129 |0.21 |
+| 5 |133 |0.23 |
+| 6 |135 |0.24 |
+| 7 |138 |0.28 |
+| 8 |142 |0.30 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 |2.8 |212 |
+| 3 |3.2 |208 |
+| 4 |3.6 |205 |
+| 5 |5.5 |200 |
+| 6 |7 |195 |
 
 ## FORMULA
 
@@ -119,15 +120,18 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ## MODEL GRAPH
 
-### A. Open circuit characteristics (If vs Eg)
+### A. Open circuit characteristics (IF vs EG)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="739" height="306" alt="image" src="https://github.com/user-attachments/assets/e1fc1582-b991-42ab-971e-ebbce792e644" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1114" height="342" alt="image" src="https://github.com/user-attachments/assets/b84641e9-6e77-4750-bf98-25f5d3ae91da" />
+
+
 
 **Figure 5:** Load characteristics
 
