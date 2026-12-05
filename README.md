@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Abishek V A | **Reg. No.:** |26018663 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |05/12/2026 | **Batch / Section:** |19EE305 |
 
 ---
 
@@ -56,7 +56,13 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="777" height="525" alt="WhatsApp Image 2026-12-05 at 8 57 23 PM" src="https://github.com/user-attachments/assets/2074dc67-7c95-4611-9766-9b2eeed3d23c" />
+
+
+<img width="774" height="410" alt="WhatsApp Image 2026-12-05 at 8 57 23 PM (1)" src="https://github.com/user-attachments/assets/3f844041-c9ce-4b55-9a15-efa7a58c0f08" />
+
+
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,7 +72,8 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="922" height="796" alt="{794B62B2-F250-448B-8AF8-D040B8E2DEA9}" src="https://github.com/user-attachments/assets/b2db969a-f041-4421-a11d-488c666d3565" />
+
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
